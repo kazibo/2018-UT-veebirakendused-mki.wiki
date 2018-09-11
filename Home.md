@@ -12,3 +12,5 @@
 [Project topic and prototype](https://github.com/kazibo/2018-UT-veebirakendused-mki/wiki/Prototype)
 
 [Project plan](https://github.com/kazibo/2018-UT-veebirakendused-mki/wiki/Plan)
+
+[Resource list]
