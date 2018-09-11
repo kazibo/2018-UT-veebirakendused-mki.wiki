@@ -1,8 +1,8 @@
 ## Welcome to the Nelichan wiki!
 
-## This is University of Tartu 2018's autumn semester Web Apps course student's project.
+### This is University of Tartu 2018's autumn semester Web Apps course student's project.
 
-## Participants:
+### Participants:
 * Mihhail Plohhotnitsenko
 * Jekaterina Gorohhova
 * Igor Atsberger
