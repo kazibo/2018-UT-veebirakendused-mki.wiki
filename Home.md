@@ -7,8 +7,8 @@
 * Jekaterina Gorohhova
 * Igor Atsberger
 
-[Project website (project itself)]()
+[Project website (project itself)]
 
 [Project topic and prototype](https://github.com/kazibo/2018-UT-veebirakendused-mki/wiki/Prototype)
 
-[Project plan]
+[Project plan](https://github.com/kazibo/2018-UT-veebirakendused-mki/wiki/Plan)
