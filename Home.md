@@ -1,6 +1,6 @@
-# Welcome to the 2018-UT-veebirakendused-mki wiki!
+## Welcome to the Nelichan wiki!
 
-# This is University of Tartu 2018's autumn semester Web Apps course student's project.
+## This is University of Tartu 2018's autumn semester Web Apps course student's project.
 
 ## Participants:
 * Mihhail Plohhotnitsenko
