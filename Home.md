@@ -13,4 +13,4 @@
 
 [Project plan](https://github.com/kazibo/2018-UT-veebirakendused-mki/wiki/Plan)
 
-[Resource list]
+[Resource list](https://github.com/kazibo/2018-UT-veebirakendused-mki/wiki/List-of-resources)
