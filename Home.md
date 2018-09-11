@@ -9,6 +9,6 @@
 
 Project website (project itself): 
 
-Project topic and prototype:
+Project topic and prototype: https://github.com/kazibo/2018-UT-veebirakendused-mki/wiki/Prototype
 
 Project plan:
