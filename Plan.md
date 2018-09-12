@@ -2,4 +2,4 @@ Here are our project plan and estimations based on our scanty experience and ima
 Our team decided to make an Estonian imageboard using such technologies as MySQL for being able to create and access a database, HTML, PHP for an engine, Apache web server and maybe JavaScript for some interactive features.
 Taking into account that none of us has any experience in web development, we concluded that it would be better to split all work into equal parts and help each other in case of any problems since for now we don't know yet which tasks we will need to do and which difficulties we will face with.
 The leader of our team is Igor Atsberger, but we tend to make all decisions together, discussing possible options.
-As we all live in the same building, it is more convenient to meet in the evenings in the same room and talk over our objectives face to face.
+As we all live in the same building, it is more convenient to meet in the evenings in the same room and talk over our objectives face to face. We'll try to achieve key points as fast as possible to receive more of them and to have an advantage.
