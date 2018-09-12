@@ -3,3 +3,5 @@ Our project is going to be something like Estonian imageboard (like 4chan), but 
 Home page: https://marvelapp.com/43i5gfa/screen/47651522
 
 Inside a thread: https://marvelapp.com/43i5gfa/screen/47694797
+
+Rules page: https://marvelapp.com/43i5gfa/screen/47757994
