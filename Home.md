@@ -7,7 +7,7 @@
 * Jekaterina Gorohhova
 * Igor Atsberger
 
-[Project website (project itself)]
+[Project website (project itself)](nelichan.tk)
 
 [Project topic and prototype](https://github.com/kazibo/2018-UT-veebirakendused-mki/wiki/Prototype)
 
