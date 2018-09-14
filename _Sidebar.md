@@ -1,16 +1,16 @@
-Home
+[Project website (project itself)](http://nelichan.tk/)
 
-List of resources
+[Project topic and prototype](https://github.com/kazibo/2018-UT-veebirakendused-mki/wiki/Prototype)
 
-Plan
+[Project plan](https://github.com/kazibo/2018-UT-veebirakendused-mki/wiki/Plan)
 
-Prototype
+[Resource list](https://github.com/kazibo/2018-UT-veebirakendused-mki/wiki/List-of-resources)
 
-Progress
-* Step 1
-* Step 2
-* Step 3
-* Step 4
-* Step 5
-* Step 6
-* Step 7
+[Work Progress](https://github.com/kazibo/2018-UT-veebirakendused-mki/wiki/Progress)
+* [Step 1]()
+* [Step 2]()
+* [Step 3]()
+* [Step 4]()
+* [Step 5]()
+* [Step 6]()
+* [Step 7]()
