@@ -1,7 +1,5 @@
 Home
 
-HTML Code
-
 List of resources
 
 Plan
