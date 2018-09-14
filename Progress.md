@@ -1,4 +1,7 @@
 
-Header1 | Header2 | Header 3
+Header1 | Etap | Points
 ------- | ------- | --------
-First   | Second  | Third
+Rakenduse koodirepositooriumi üles seadmine   | First  | 1
+Prototüüp | First  | 3
+Projektiplaan | First  | 5
+Rakenduse ülesseadmine testkeskkonda | Second  | 5
