@@ -1,5 +1,6 @@
 ```
-<!doctype html> <html lang="en">
+<!doctype html>
+<html lang="en">
         <head>
         <meta charset="utf-8"/>
         <title>Nelichan</title>
@@ -18,11 +19,12 @@
                 color="#0070FF">g</font><font size="9" color="#2300FF">r</font>$
                 size="9" color="#7C00FF">e</font><font size="9"
                 color="#D500FF">s</font><font size="9"
- color="#FF0061">s</font></b></center>
+                color="#FF0061">s</font></b></center>
 
                 <center><img src= "unavailable.gif" alt="jumping bunny"/></cent$
 
                 <center><b><font size="4" color="#FF0C00">Watch that jumping bu$
-while we learn some magic</font></b></center>
-        </body> </html>
+                           while we learn some magic</font></b></center>
+        </body>
+</html>
 ```
