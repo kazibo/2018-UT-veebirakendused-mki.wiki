@@ -1,8 +1,13 @@
 Home
+
 HTML Code
+
 List of resources
+
 Plan
+
 Prototype
+
 Progress
 * Step 1
 * Step 2
