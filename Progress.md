@@ -5,7 +5,7 @@ Here are goals - the ones that we have already achieved and the ones that we are
 ### 1. etapp
 * ~~Rakenduse koodirepositooriumi üles seadmine (1p)~~
 * ~~Prototüüp (3p)~~
-* Projektiplaan (5p)
+* ~~Projektiplaan (5p)~~
 ### 2. etapp
 * ~~Rakenduse ülesseadmine testkeskkonda (5p)~~
 ### Lihtsad võtted (1p/võte):
