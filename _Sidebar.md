@@ -1,4 +1,4 @@
-[Project website (project itself)](http://nelichan.tk/)
+[Home](https://github.com/kazibo/2018-UT-veebirakendused-mki/wiki)
 
 [Project topic and prototype](https://github.com/kazibo/2018-UT-veebirakendused-mki/wiki/Prototype)
 
