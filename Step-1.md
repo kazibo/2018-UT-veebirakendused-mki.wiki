@@ -7,3 +7,5 @@ Projektiplaan | 1. | 5**p**
 Rakenduse ülesseadmine testkeskkonda | 2. | 6**p**
 SSL kasutamine | 5. | 12**p**
  | **Total** | **27**
+
+#**SSL kasutamine**
