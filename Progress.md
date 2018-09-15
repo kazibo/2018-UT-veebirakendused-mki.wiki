@@ -6,5 +6,5 @@ Prototüüp | Esimene | 3
 Projektiplaan | Esimene | 5
 Rakenduse ülesseadmine testkeskkonda | Teine | 6
 
-               Total Points | 15
+Total Points | 15
 ------- | --------
