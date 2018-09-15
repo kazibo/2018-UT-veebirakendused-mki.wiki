@@ -9,3 +9,5 @@ SSL kasutamine | 5. | 12**p**
  | **Total** | **27**
 
 ## SSL kasutamine
+Currently you can access site both with *http*(http://nelichan.tk) and *https*(https://nelichan.tk) (readdressing is off, just in case of something)
+You can check SSL certificate [here](https://www.sslshopper.com/ssl-checker.html#hostname=nelichan.tk)
