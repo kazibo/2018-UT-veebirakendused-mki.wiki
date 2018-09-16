@@ -1,5 +1,5 @@
 
-Ülesanne | Etap | Points
+Task | Stage | Points
 ------- | ------- | --------
 Rakenduse koodirepositooriumi üles seadmine   | 1. | 1**p**
 Prototüüp | 1. | 3**p**
