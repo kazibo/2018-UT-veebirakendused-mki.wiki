@@ -6,8 +6,6 @@ Prototüüp | 1. | 3**p**
 Projektiplaan | 1. | 5**p**
 Rakenduse ülesseadmine testkeskkonda | 2. | 6**p**
 SSL kasutamine | 6. | 12**p**
-**Side Tasks**|   |  
-Aknasuuruste tugi |   | 1**p**
   | **Total** | **28p**
 
 ## SSL kasutamine
