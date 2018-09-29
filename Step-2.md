@@ -15,6 +15,7 @@ Külastajate statistika kogumine? | 5. | -**p**
   | **Total** | **11.4p**
 
 **Control points table**
+
 Task | Points
 ------- | --------
 (X)HTML kehtivus | 2**p**
