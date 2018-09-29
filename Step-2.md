@@ -9,7 +9,7 @@ Javascript-ga lehel muudatuste tegemine | 3. | 1.2**p**
 Lehtede näitamine pärast meldimist | 3. | 1.2**p**
 Automaatteavitus | 3. | 1.2**p**
 Autoriseerimine | 4. | 4.2**p**
-Veebilehel sisu esitamine kaardil? | 4. | -**p**
+Veebilehel sisu esitamine kaardil? | 4. | ?**p**
 Mitmekeelne kasutajaliides? | 4. | ?**p**
 Külastajate statistika kogumine? | 5. | ?**p**
   | **Total** | **11.4p**
