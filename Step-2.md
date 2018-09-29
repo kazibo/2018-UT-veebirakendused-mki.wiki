@@ -26,3 +26,25 @@ Veebilehitsejate tugi? | ?**p**
 Aknasuuruste tugi | 1**p**
 Heade praktikate järgimine? | ?**p**
                           **Total** | **9p**
+
+## Andmete salvestamine andmebaasi
+-
+## Andmebaasi andmete esitamine
+-
+## Agregeeritud andmete esitamine
+-
+## Koondatud ehk agregeeritud andmete esitamine
+-
+## Javascript-ga lehel muudatuste tegemine
+-
+## Lehtede näitamine pärast meldimist
+-
+## Automaatteavitus
+-
+## Autoriseerimine
+-
+## Veebilehel sisu esitamine kaardil
+-
+## Mitmekeelne kasutajaliides
+-
+## Külastajate statistika kogumine
