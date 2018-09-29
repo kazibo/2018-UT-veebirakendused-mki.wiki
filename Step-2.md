@@ -25,4 +25,4 @@ Vastavus WCAG 2.0 standardile | 2**p**
 Veebilehitsejate tugi? | -**p**
 Aknasuuruste tugi | 1**p**
 Heade praktikate järgimine? | -**p**
-                    **Total** | **9p**
+                                        **Total** | **9p**
