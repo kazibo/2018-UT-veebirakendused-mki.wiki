@@ -34,7 +34,7 @@ Count of users last week is presented as well as most popular country and browse
 ## Javascript-ga lehel muudatuste tegemine
 Login and registration windows are on JavaScript
 ## Lehtede näitamine pärast meldimist
--
+?
 ## Automaatteavitus
 Upon registration email is being sent
 ## Autoriseerimine
