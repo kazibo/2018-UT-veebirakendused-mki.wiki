@@ -6,13 +6,13 @@ Andmebaasi andmete esitamine | 3. | 1.2**p**
 Agregeeritud andmete esitamine? | 3. | 1.2**p**
 Koondatud ehk agregeeritud andmete esitamine | 3. | 1.2**p**
 Javascript-ga lehel muudatuste tegemine | 3. | 1.2**p**
-Lehtede näitamine pärast meldimist | 3. | 1.2**p**
+Lehtede näitamine pärast meldimist | 3. | ?**p**
 Automaatteavitus | 3. | 1.2**p**
 Autoriseerimine | 4. | 4.2**p**
 Veebilehel sisu esitamine kaardil? | 4. | ?**p**
 Mitmekeelne kasutajaliides? | 4. | ?**p**
 Külastajate statistika kogumine? | 5. | 9.8**p**
-  | **Total** | **22.4p**
+  | **Total** | **21.2p**
 
 **Control points table**
 
@@ -28,23 +28,18 @@ Heade praktikate järgimine? | ?**p**
                           **Total** | **9p**
 
 ## Andmete salvestamine andmebaasi
--
+Currently user accounts and visitor stats are being saved
 ## Andmebaasi andmete esitamine
--
+User stats are displayead at the bottom of the page
 ## Agregeeritud andmete esitamine
--
-## Koondatud ehk agregeeritud andmete esitamine
--
+Count of users last week is presented as well as most popular country and browser
 ## Javascript-ga lehel muudatuste tegemine
--
+Login and registration windows are on JavaScript
 ## Lehtede näitamine pärast meldimist
 -
 ## Automaatteavitus
--
+Upon registration email is being sent
 ## Autoriseerimine
--
-## Veebilehel sisu esitamine kaardil
--
-## Mitmekeelne kasutajaliides
--
+Registration and logging in are present
 ## Külastajate statistika kogumine
+Browser, country and number of visitors are collected and shown
