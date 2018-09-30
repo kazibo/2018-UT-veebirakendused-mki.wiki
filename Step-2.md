@@ -3,7 +3,7 @@ Task | Stage | Points
 ------- | ------- | --------
 Andmete salvestamine andmebaasi   | 3. | 1.2**p**
 Andmebaasi andmete esitamine | 3. | 1.2**p**
-Agregeeritud andmete esitamine? | 3. | ?**p**
+Agregeeritud andmete esitamine? | 3. | 1.2**p**
 Koondatud ehk agregeeritud andmete esitamine | 3. | 1.2**p**
 Javascript-ga lehel muudatuste tegemine | 3. | 1.2**p**
 Lehtede näitamine pärast meldimist | 3. | 1.2**p**
