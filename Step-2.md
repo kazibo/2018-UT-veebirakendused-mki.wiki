@@ -12,7 +12,7 @@ Autoriseerimine | 4. | 4.2**p**
 Veebilehel sisu esitamine kaardil? | 4. | ?**p**
 Mitmekeelne kasutajaliides? | 4. | ?**p**
 Külastajate statistika kogumine? | 5. | ?**p**
-  | **Total** | **11.4p**
+  | **Total** | **12.6p**
 
 **Control points table**
 
