@@ -3,7 +3,7 @@ Task | Stage | Points
 Otsingumootorite optimeerimine   | 4. | 3**p**
 Kaardi kasutamine |4.| 3**p**
 Pangalingi kasutamine |4.| 3**p**
-  | **Total** | **6p**
+  | **Total** | **9p**
 
 **Control points table**
 
