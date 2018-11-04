@@ -1,0 +1,20 @@
+Task | Stage | Points
+------- | ------- | --------
+Otsingumootorite optimeerimine   | 4. | 3**p**
+  | **Total** | **3p**
+
+**Control points table**
+
+Task | Points
+------- | --------
+(X)HTML kehtivus | 2**p**
+CSS kehtivus | 2**p**
+Kujundus, sisu ja loogika on eraldatud | 2**p**
+Vastavus WCAG 2.0 standardile | 2**p**
+Veebilehitsejate tugi | ?**p**
+Aknasuuruste tugi | 1**p**
+Heade praktikate järgimine | 2**p**
+                          **Total** | **9p**
+
+## SQL injection security
+Sql queries edited so that prepared statements are used
