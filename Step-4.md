@@ -20,5 +20,5 @@ Heade praktikate järgimine | 2**p**
 ## SQL injection security
 Sql queries edited so that prepared statements are used
 Database name and password are in external file in folder in server's root directory
-##Kaardi kasutamine
+## Kaardi kasutamine
 On the page "About" the map is present
