@@ -6,6 +6,6 @@
 * [Step 2](https://github.com/kazibo/2018-UT-veebirakendused-mki/wiki/Step-2)
 * [Step 3](https://github.com/kazibo/2018-UT-veebirakendused-mki/wiki/Step-3)
 * [Step 4](https://github.com/kazibo/2018-UT-veebirakendused-mki/wiki/Step-4)
-* [Step 5]()
+* [Step 5](https://github.com/kazibo/2018-UT-veebirakendused-mki/wiki/Step-5)
 * [Step 6]()
 * [Step 7]()
