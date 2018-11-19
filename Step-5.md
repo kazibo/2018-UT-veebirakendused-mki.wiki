@@ -22,13 +22,20 @@ Heade praktikate järgimine | 2**p**
                           **Total** | **9p**
 
 ## Mitmekeelne kasutajaliides
--
+Added Estonian and English languages support
+There is a button for language swapping, which indicates currently selected language
+
 ## Andmete surumine
+
 
 ## Pangalingi kasutamine
 
+
 ## AJAX kasutamine
+
 
 ## AJAX viited
 
+
 ## interaktiivne ehk rakendusesisene abiinfo
+If you hover over "Neli-Chan" logo at the top of any page to see a hint
