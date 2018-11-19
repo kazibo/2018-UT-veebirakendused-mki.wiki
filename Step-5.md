@@ -26,16 +26,13 @@ Added Estonian and English languages support
 There is a button for language swapping, which indicates currently selected language
 
 ## Andmete surumine
-
-
-## Pangalingi kasutamine
-
+Visitors stat is updated using AJAX (js/stats_visitor.js)
 
 ## AJAX kasutamine
-
+Stats for top country, browser and OS are done with the AJAX using XMLHTTP requests (js/stats_browser.js, js/stats_country.js, js/stats_os.js)
 
 ## AJAX viited
-
+There is a link on main page "Check Stats", which links to the stats at the bottom of page
 
 ## interaktiivne ehk rakendusesisene abiinfo
 If you hover over "Neli-Chan" logo at the top of any page to see a hint
