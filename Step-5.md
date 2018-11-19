@@ -12,11 +12,12 @@ interaktiivne ehk rakendusesisene abiinfo   | 3. | 0.6**p**
 
 Task | Points
 ------- | --------
-(X)HTML kehtivus | ?**p**
-CSS kehtivus | ?**p**
-Kujundus, sisu ja loogika on eraldatud | ?**p**
-Vastavus WCAG 2.0 standardile | ?**p**
-Veebilehitsejate tugi | ?**p**
-Aknasuuruste tugi | ?**p**
-Heade praktikate järgimine | ?**p**
-                          **Total** | **?p**
+(X)HTML kehtivus | 2**p**
+CSS kehtivus | 2**p**
+Kujundus, sisu ja loogika on eraldatud | 1**p**
+Vastavus WCAG 2.0 standardile | 1**p**
+Veebilehitsejate tugi | 1**p**
+Aknasuuruste tugi | 0**p**
+Heade praktikate järgimine | 2**p**
+                          **Total** | **9p**
+
