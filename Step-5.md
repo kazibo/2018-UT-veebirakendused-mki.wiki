@@ -21,3 +21,14 @@ Aknasuuruste tugi | 0**p**
 Heade praktikate järgimine | 2**p**
                           **Total** | **9p**
 
+## Mitmekeelne kasutajaliides
+-
+## Andmete surumine
+
+## Pangalingi kasutamine
+
+## AJAX kasutamine
+
+## AJAX viited
+
+## interaktiivne ehk rakendusesisene abiinfo
