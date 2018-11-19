@@ -14,7 +14,7 @@ Task | Points
 CSS kehtivus | 2**p**
 Kujundus, sisu ja loogika on eraldatud | 2**p**
 Vastavus WCAG 2.0 standardile | 1**p**
-Veebilehitsejate tugi | ?**p**
+Veebilehitsejate tugi | 0**p**
 Aknasuuruste tugi | 1**p**
 Heade praktikate järgimine | 2**p**
                           **Total** | **10p**
