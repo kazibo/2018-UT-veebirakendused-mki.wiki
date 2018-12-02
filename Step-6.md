@@ -15,6 +15,7 @@ Veebilehitsejate tugi | 1**p**
 Aknasuuruste tugi | 1**p**
 Heade praktikate järgimine | 3**p**
                           **Total** | **9p**
+
 ##Optimization
 -Use video formats for animated content - gif replaced with webm
 -Properly size images - webm resized
