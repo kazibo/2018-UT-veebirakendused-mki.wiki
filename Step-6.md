@@ -12,9 +12,9 @@ CSS kehtivus | 2**p**
 Kujundus, sisu ja loogika on eraldatud | 1**p**
 Vastavus WCAG 2.0 standardile | 1**p**
 Veebilehitsejate tugi | 1**p**
-Aknasuuruste tugi | 1**p**
+Aknasuuruste tugi | 0**p**
 Heade praktikate järgimine | 3**p**
-                          **Total** | **9p**
+                          **Total** | **8p**
 
 ## Optimization
 - Use video formats for animated content - gif replaced with webm
