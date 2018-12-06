@@ -22,4 +22,4 @@ Heade praktikate järgimine | 3**p**
 - Serve static assets with an efficient cache policy - caching enabled (with .htaccess)
 - Minimized critical requests depth (merged some .js and .css files into one)
 - Minimized javascript execution time (.js files with according to them .php files used for statistics were overwritten to execute faster)
-- Result: Improved from 60% to 96% ([Pagespeed](https://developers.google.com/speed/pagespeed/insights/?hl=en&url=http%3A%2F%2Fnelichan.tk%2F))
+- Result: Improved from 60% to 88% ([Pagespeed](https://developers.google.com/speed/pagespeed/insights/?hl=en&url=http%3A%2F%2Fnelichan.tk%2F))
