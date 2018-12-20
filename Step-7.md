@@ -1,7 +1,4 @@
-Task | Stage | Points
-------- | ------- | --------
-Joudlustestid | 6. | 4.8**p**
-  | **Total** | **4.8p**
+**Selleks etapiks me midagi ei teinud**
 
 **Control points table**
 
